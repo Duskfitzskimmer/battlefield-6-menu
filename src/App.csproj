@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <AssemblyName>battlefield-6-menu</AssemblyName>
+  </PropertyGroup>
+</Project>
+# u82e-27e9
