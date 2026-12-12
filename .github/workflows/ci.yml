@@ -1,0 +1,9 @@
+name: sh-gu9h6b7ee6
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# bwtr-a64b
